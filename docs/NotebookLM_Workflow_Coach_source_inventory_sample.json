@@ -1,0 +1,29 @@
+[
+  {
+    "source": "https://example.com/report",
+    "type": "web-url",
+    "title": "report",
+    "notebooklm_ready": "likely",
+    "sensitivity": "public-or-sample",
+    "role": "practice",
+    "notes": "Review access, copyright, and whether this source needs cleaning before upload."
+  },
+  {
+    "source": "feedback.csv",
+    "type": "spreadsheet",
+    "title": "feedback.csv",
+    "notebooklm_ready": "prepare-summary-first",
+    "sensitivity": "public-or-sample",
+    "role": "practice",
+    "notes": "Review access, copyright, and whether this source needs cleaning before upload."
+  },
+  {
+    "source": "team SOP document",
+    "type": "note-or-unknown",
+    "title": "team SOP document",
+    "notebooklm_ready": "needs-review",
+    "sensitivity": "public-or-sample",
+    "role": "practice",
+    "notes": "Review access, copyright, and whether this source needs cleaning before upload."
+  }
+]
